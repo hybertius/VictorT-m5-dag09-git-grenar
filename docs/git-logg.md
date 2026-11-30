@@ -95,6 +95,8 @@ Länk till din pull request (på ditt eget repo):
 
 Vad är det värsta som kan hända om man kör `git push --force` på en gren som andra använder?
 
+Det värsta är att en force-push skriver över historiken på en delad gren. Då kan andras commits försvinna från grenens historik, vilket kan göra att deras lokala grenar hamnar ur synk och leda till konflikter eller förlorat arbete.
+
 ## 7. .gitignore
 
 En `.env`-fil kan innehålla lösenord och API-nycklar. Om den committas kan hemligheterna exponeras och finnas kvar i Git-historiken även om filen senare tas bort.
